@@ -1,0 +1,6 @@
+{
+  "name": "Vikas Valley Public School",
+  "description": "Official digital platform, Website CMS, and four-portal School ERP ecosystem for Vikas Valley Public School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
